@@ -9,7 +9,7 @@ chmod +x check-lab.sh
 
 The script will run through each condition and print `PASS` or `FAIL` with a hint for anything that fails. All checks must pass before you submit.
 
-In addition, update the `README.md` in the `docker-lab` directory with your own content in each section. We expect a complete README.
+In addition, update the `README.md` in the `inet4031-testlab12` directory with your own content in each section. We expect a complete README.
 
 Once your repository has been completed and updated, upload your repository's link into your group's document.
 
