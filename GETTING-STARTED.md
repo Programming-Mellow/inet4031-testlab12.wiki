@@ -1,0 +1,86 @@
+## The Goal
+
+You have a working Ubuntu Server VM. Now you are going to deploy a real, multi-service application on it using Docker and Docker Compose.
+
+You will containerize three components that you already know from earlier labs:
+- Apache2    : acts as a reverse proxy, the only service exposed to the outside
+- Flask      : a Python web API that handles application logic
+- MariaDB    : a relational database that stores application data
+
+As you know from previous lectures and labs, Apache is used as a service to serve a website. In this lab, it serves the same purpose but instead of hosting files from /var/www/html, it's acting as a reverse proxy. A reverse proxy is essentially a traffic cop that sits at the front door (port 80 in this case) and decides where to send each request. If you're familiar with AWS or cloud platforms in general, it's similar to how a load balancer operates.
+
+When a request comes in for /api/tickets, Apache doesn't handle it. Instead, it forwards it to Flask. The browser never talks to Flask directly. From the outside, it looks like Apache is doing everything, but it's quietly handing off the work.
+
+Essentially, Apache isn't running application logic here, but rather receiving and redirecting traffic.
+
+Take a look at the `flask-app.conf` file in `apache/` later on, you will see how the forwarding rules are defined.
+
+***
+
+The application code is already written for you. Your job is to containerize it, wire it together with Docker Compose, and verify that it runs correctly.
+
+Before we begin the lab, think about these questions first.
+1. What order do these three services need to start in? Can Apache come up before Flask is ready? Can Flask connect to MariaDB before it finishes initializing?
+2. What is the difference between a container that is "running" and a container that is "healthy?"
+
+## Getting Started
+
+First, we will set up the Remote-SSH extension into VSCode. If you haven't already, please install VSCode onto your system [here](https://code.visualstudio.com/download).
+
+Hover to the extensions icon on the sidebar in VSCode and click it to navigate to the extensions page.
+
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/8e66993e-b4e8-44bd-8f90-402af2ace5ce" />
+
+***
+
+Search up "Remote - SSH" and you should see an extension made by Microsoft with 33 million installs. Install it and wait for it to complete.
+
+<img width="1202" height="800" alt="image2" src="https://github.com/user-attachments/assets/c5f2f790-56fb-49fb-af2a-a9425198f3f0" />
+
+***
+
+In the bottom left corner of the VSCode window, you should see two arrows facing each other. Click it and you should be presented a menu.
+
+<img width="1202" height="800" alt="image3" src="https://github.com/user-attachments/assets/d09c79a5-6a81-4c6b-a093-a1a1006a7426" />
+
+***
+
+Click "Connect to Host..." and input your VM's IP address as you normally would when you SSH via your CLI (command line interface).
+
+<img width="1202" height="800" alt="image" src="https://github.com/user-attachments/assets/2decd790-ec63-48db-a801-21286f12dff2" />
+
+***
+
+After connecting successfully, you should see in the bottom left corner your VM's IP address. From here, I would recommend opening your home directory folder so it is displayed in your VSCode window and opening a new terminal instance by using the tabs on the top left corner of your VSCode Window.
+
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/9787e27c-0eb6-44e7-97e9-fa0cbb6d558c" />
+
+***
+
+Make sure that you're in your home directory `(/home/username)` by running the `pwd` command in your terminal.
+
+Clone this repository and navigate into it.
+
+> `git clone https://github.com/Programming-Mellow/inet4031-testlab12.git`
+>
+> `cd inet4031-testlab12`
+
+
+Install Docker by following the guide [here](https://docs.docker.com/engine/install/ubuntu/).
+
+Afterwards, verify that Docker and Docker Compose are installed on your VM:
+>`docker --version`
+>
+>`docker compose version`
+
+Add your user to the docker group so you can run Docker commands without sudo:
+
+> `sudo usermod -aG docker $USER`
+>
+> `newgrp docker`
+
+The first command adds you to the group permanently. The second applies it to your current terminal session immediately without requiring a full logout. If you open a new terminal later, the group will already be active.
+
+_Note: if you skip this step, Docker commands will silently fail with a permission denied error and the check script will report false failures._
+
+**Let's move onto the exciting part of this lab now!**
