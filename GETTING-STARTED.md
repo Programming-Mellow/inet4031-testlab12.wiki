@@ -33,7 +33,7 @@ Before we begin the lab, think about these questions first and write your answer
 
 ## Getting Started
 
-First, we will set up the Remote-SSH extension into VSCode. If you haven't already, please install VSCode onto your system [here](https://code.visualstudio.com/download).
+First, we will set up the Remote-SSH extension into VSCode. If you haven't already, please install VSCode onto your computer [here](https://code.visualstudio.com/download).
 
 Hover to the extensions icon on the sidebar in VSCode and click it to navigate to the extensions page.
 
