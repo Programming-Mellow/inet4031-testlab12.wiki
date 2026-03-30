@@ -37,7 +37,7 @@ curl -X POST http://localhost:80/api/tickets \
   -H "Content-Type: application/json" \
   -d '{"title": "My first ticket", "description": "Testing the API"}'
 ```
-Expected: `{"id": 2, "message": "Ticket created successfully"}`
+Expected: `{"id": 2, "message": "Ticket created successfully"}; You should also see the ticket you created via the website form.`
 
 **6.** Data persists after restarting the database container:
 ```bash
