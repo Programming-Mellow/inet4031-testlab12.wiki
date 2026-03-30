@@ -33,6 +33,6 @@ You need to add two instructions:
 
 The `COPY` and `a2ensite`/`a2dissite` lines are already there. Read them to understand how `flask-app.conf` gets loaded. Then look at `flask-app.conf` and trace through what happens when a request hits Apache on port 80 and the path starts with `/api/`.
 
-> **Questions to think about:**
+**Research the following questions and document your answers into your group's doc:**
 > - `flask-app.conf` uses `http://app:5000` as the address for Flask. Where does `app` come from, and how does Apache know how to reach it?
 > - What would happen if you changed `app` to the container's IP address? Would that be better or worse? Why?
