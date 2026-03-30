@@ -9,7 +9,7 @@ docker compose ps
 
 **2.** The frontend dashboard loads in a browser, open `http://<your-VM-IP>:80` on your computer. You should see the Ticket System page with a green "API healthy" indicator and the seed ticket listed.
 
-**Take a screenshot of the frontend dashboard with the healthy indicator and paste it into your group's document.**
+**Take a screenshot of the frontend dashboard. Ensure that it has the healthy green indicator and at least 2 tickets visible, then paste it into your group's document.**
 
 You can also test from the CLI by running this command:
 ```bash
