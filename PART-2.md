@@ -11,9 +11,8 @@ Open `app/Dockerfile`. It already has the base image, working directory, and pac
 
 The `EXPOSE` instruction and `HEALTHCHECK` are already there. Read them, they will matter when you review Docker Compose in Part 3.
 
-> **Questions to think about:**
-> - Why do we `COPY requirements.txt` and run `pip install` *before* copying `app.py`? What happens to Docker's build cache if you swap that order?
-> - The `HEALTHCHECK` uses Python to make an HTTP request to `/health`. What does that endpoint need to return for the healthcheck to be considered passing?
+> **A question to think about:**
+> - Why do we `COPY requirements.txt` and run `pip install` *before* copying `app.py`?
 
 ### Step 2b: Apache Dockerfile (`apache/Dockerfile`)
 
