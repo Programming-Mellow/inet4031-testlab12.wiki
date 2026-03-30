@@ -1,4 +1,12 @@
 ## The Goal
+Similar to other labs, you will create a collaborative document with your group to submit your individual work altogether. Throughout this lab, we will expect the following submissions (which will be pointed out throughout the lab):
+* Answers to the questions listed throughout this lab which showcases understanding of Docker and its purpose
+* A screenshot showing that `docker compose ps` brings up that the `db` and `app` are healthy
+* A screenshot where the ticket system dashboard is open and works properly in your browser at `http://<your-VM-IP>:80`, showing the green "API healthy" indicator and at least two tickets
+* A screenshot of your CLI showing `curl http://localhost:80/health` returning `{"status": "healthy", "database": "connected"}`
+* The full output of `./check-lab.sh` with all checks passing
+
+***
 
 You have a working Ubuntu Server VM. Now you are going to deploy a real, multi-service application on it using Docker and Docker Compose.
 
@@ -19,7 +27,7 @@ Take a look at the `flask-app.conf` file in `apache/` later on, you will see how
 
 The application code is already written for you. Your job is to containerize it, wire it together with Docker Compose, and verify that it runs correctly.
 
-Before we begin the lab, think about these questions first.
+Before we begin the lab, think about these questions first and write your answers into your group's doc.
 1. What order do these three services need to start in? Can Apache come up before Flask is ready? Can Flask connect to MariaDB before it finishes initializing?
 2. What is the difference between a container that is "running" and a container that is "healthy?"
 
@@ -60,24 +68,24 @@ After connecting successfully, you should see in the bottom left corner your VM'
 Make sure that you're in your home directory `(/home/username)` by running the `pwd` command in your terminal.
 
 Clone this repository and navigate into it.
-
-> `git clone https://github.com/Programming-Mellow/inet4031-testlab12.git`
->
-> `cd inet4031-testlab12`
-
+```bash
+git clone https://github.com/Programming-Mellow/inet4031-testlab12.git
+cd inet4031-testlab12
+```
 
 Install Docker by following the guide [here](https://docs.docker.com/engine/install/ubuntu/).
 
 Afterwards, verify that Docker and Docker Compose are installed on your VM:
->`docker --version`
->
->`docker compose version`
+```bash
+docker --version
+docker compose version
+```
 
 Add your user to the docker group so you can run Docker commands without sudo:
-
-> `sudo usermod -aG docker $USER`
->
-> `newgrp docker`
+```bash
+sudo usermod -aG docker $USER
+newgrp docker
+```
 
 The first command adds you to the group permanently. The second applies it to your current terminal session immediately without requiring a full logout. If you open a new terminal later, the group will already be active.
 
