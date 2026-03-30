@@ -21,7 +21,9 @@ Confirm you get an HTML response.
 ```bash
 curl http://localhost:80/health
 ```
-Expected: `{"database": "connected","status": "healthy",}`
+Expected: `{"database": "connected","status": "healthy"}`
+
+**Take a screenshot of your CLI showing `curl http://localhost:80/health` is returning the expected outcome above.**
 
 **4.** The API returns the seed ticket from the database:
 ```bash
