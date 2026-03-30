@@ -27,7 +27,7 @@ Take a look at the `flask-app.conf` file in `apache/` later on, you will see how
 
 The application code is already written for you. Your job is to containerize it, wire it together with Docker Compose, and verify that it runs correctly.
 
-Before we begin the lab, think about these questions first and write your answers into your group's doc.
+**Before we begin the lab, think about these questions first and write your answers into your group's doc.**
 1. What order do these three services need to start in? Can Apache come up before Flask is ready? Can Flask connect to MariaDB before it finishes initializing?
 2. What is the difference between a container that is "running" and a container that is "healthy?"
 
