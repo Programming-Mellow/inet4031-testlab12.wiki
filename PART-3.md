@@ -27,6 +27,6 @@ DB_HOST, DB_NAME, DB_USER, DB_PASSWORD
 
 > **Note:** `DB_HOST` is set to `db`, the service name, not an IP address. Docker's internal DNS resolves service names automatically within the shared network.
 
-> **Questions to research and think about:**
+> **Questions to research, write down your answers in your group's doc:**
 > - What is the difference between `docker compose down` and `docker compose down -v`? When would you use each one?
 > - Why does the `db` service need a healthcheck, but the `web` service does not? What does Apache do if Flask is not ready yet? What does Flask do if MariaDB is not ready yet?
