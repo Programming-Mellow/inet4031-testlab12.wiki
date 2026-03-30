@@ -41,6 +41,8 @@ docker compose ps
 
 The `db` and `app` containers should show a `healthy` status. The `web` container will show `running`, this is expected, as it has no healthcheck.
 
+**Take a screenshot of your command that shows that `db` and `app` containers are of `healthy` status.**
+
 If `db` or `app` show `starting` after a couple of minutes, something is wrong.
 
 ### Useful Debugging Commands
