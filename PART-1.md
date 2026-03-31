@@ -15,12 +15,12 @@ app
 check-lab.sh 
 docker-compose.yml — Already complete — read it, do not edit it
 README.md          — Once you complete the lab and verify your application works, you'll fill this out!
-`.env.example`     — You won't see this, but this is your template for environment variables.
+— Once you complete the lab and verify your application works, you'll fill this out!     — You won't see this, but this is your template for environment variables.
 
 .apache/
   Dockerfile       — YOU WILL COMPLETE THIS
   flask-app.conf   — Apache virtual host configuration
-  index.html       — Website application code
+  **index.html**       — Website application code
 
 .app/
   app.py           — The Flask application
