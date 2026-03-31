@@ -86,6 +86,7 @@ Add your user to the docker group so you can run Docker commands without sudo:
 sudo usermod -aG docker $USER
 newgrp docker
 ```
+_Note: if you skip this step, Docker commands will silently fail with a permission denied error and the check script will report false failures._
 
 The first command adds you to the group permanently. The second applies it to your current terminal session immediately without requiring a full logout. If you open a new terminal later, the group will already be active.
 
@@ -117,7 +118,5 @@ Share images, automate workflows, and more with a free Docker ID:
 For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
-
-_Note: if you skip this step, Docker commands will silently fail with a permission denied error and the check script will report false failures._
 
 **Let's move onto the exciting part of this lab now!**
