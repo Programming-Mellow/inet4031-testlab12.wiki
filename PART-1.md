@@ -9,15 +9,16 @@ ls -R
 You should see:
 
 ```
-app/
-  app.py           — The Flask application
-  requirements.txt — Python dependencies
-  Dockerfile       — YOU WILL COMPLETE THIS
-  init.sql         — SQL that sets up the database on first run
-
-apache/
+.apache/
   Dockerfile       — YOU WILL COMPLETE THIS
   flask-app.conf   — Apache virtual host configuration
+  index.html       — Website application code
+
+.app/
+  app.py           — The Flask application
+  Dockerfile       — YOU WILL COMPLETE THIS
+  init.sql         — SQL that sets up the database on first run
+  requirements.txt — Python dependencies
 
 docker-compose.yml — Already complete — read it, do not edit it
 .env.example       — Template for your environment variables
