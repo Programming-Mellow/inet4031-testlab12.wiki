@@ -14,6 +14,8 @@ The `EXPOSE` instruction and `HEALTHCHECK` are already there. Read them, they wi
 **Write down the answer to this question in your group's document:**
 > - Why do we `COPY requirements.txt` and run `pip install` *before* copying `app.py`?
 
+Make sure you remove the "#" in front of these two lines so they are no longer comments.
+
 ### Step 2b: Apache Dockerfile (`apache/Dockerfile`)
 
 Open `apache/Dockerfile`. The base image is `ubuntu:24.04`, and Apache2 is installed via `apt`, the same package you installed on your VM in an earlier lab.
