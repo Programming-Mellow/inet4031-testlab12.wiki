@@ -89,7 +89,7 @@ newgrp docker
 
 The first command adds you to the group permanently. The second applies it to your current terminal session immediately without requiring a full logout. If you open a new terminal later, the group will already be active.
 
-Attach a screenshot of your successful run of the command listed below:
+Attach a screenshot into your document of your successful run of the command listed below:
 ```bash
 sudo docker run hello-world
 ```
