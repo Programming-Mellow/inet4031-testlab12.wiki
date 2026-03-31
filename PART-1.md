@@ -13,7 +13,7 @@ You should see:
 apache 
 app 
 check-lab.sh 
-docker-compose.yml — Already complete — read it, do not edit it
+docker-compose.yml — Already complete. Read it, do not edit it
 README.md          — YOU WILL COMPLETE THIS AFTER COMPLETING LAB
 .env.example       — You won't see this, but this is your template for environment variables
 
