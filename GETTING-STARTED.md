@@ -8,7 +8,7 @@ Similar to other labs, you will create a collaborative document with your group 
 
 ***
 
-You have a working Ubuntu Server VM. Now you are going to deploy a real, multi-service application on it using Docker and Docker Compose.
+You have a working Ubuntu Server VM. Now you are going to deploy a real, multi-service application on it using Docker and Docker Compose. The application you're going to be containerizing is a simple IT ticket dashboard that has a description, status, and timestamp.
 
 You will containerize three components that you already know from earlier labs:
 - Apache2    : acts as a reverse proxy, the only service exposed to the outside
