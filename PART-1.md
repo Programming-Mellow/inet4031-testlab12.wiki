@@ -9,6 +9,13 @@ ls -R
 You should see:
 
 ```
+.:
+apache 
+app 
+check-lab.sh 
+docker-compose.yml — Already complete — read it, do not edit it
+README.md          — Once you complete the lab and verify your application works, you'll fill this out!
+
 .apache/
   Dockerfile       — YOU WILL COMPLETE THIS
   flask-app.conf   — Apache virtual host configuration
@@ -19,9 +26,6 @@ You should see:
   Dockerfile       — YOU WILL COMPLETE THIS
   init.sql         — SQL that sets up the database on first run
   requirements.txt — Python dependencies
-
-docker-compose.yml — Already complete — read it, do not edit it
-.env.example       — Template for your environment variables
 ```
 
 Open each file and read it before making any changes. Pay attention to:
