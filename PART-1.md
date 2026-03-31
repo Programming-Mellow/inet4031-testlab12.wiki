@@ -15,6 +15,7 @@ app
 check-lab.sh 
 docker-compose.yml — Already complete — read it, do not edit it
 README.md          — Once you complete the lab and verify your application works, you'll fill this out!
+`.env.example`     — You won't see this, but this is your template for environment variables.
 
 .apache/
   Dockerfile       — YOU WILL COMPLETE THIS
