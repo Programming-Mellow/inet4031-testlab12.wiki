@@ -3,7 +3,7 @@ Similar to other labs, you will create a collaborative document with your group 
 * Answers to the questions listed throughout this lab which showcases understanding of Docker and its purpose
 * A screenshot showing that `docker compose ps` brings up that the `db` and `app` are healthy
 * A screenshot where the ticket system dashboard is open and works properly in your browser at `http://<your-VM-IP>:80`, showing the green "API healthy" indicator and at least two tickets
-* A screenshot of your CLI showing `curl http://localhost:80/health` returning `{"status": "healthy", "database": "connected"}`
+* A screenshot of your CLI showing `curl http://localhost:80/health` returning `{"database": "connected","status": "healthy"}`
 * The full output of `./check-lab.sh` with all checks passing
 
 ***
