@@ -43,7 +43,7 @@ The `db` and `app` containers should show a `healthy` status. The `web` containe
 
 **Take a screenshot of your command that shows that `db` and `app` containers are of `healthy` status and add it into your group's document.**
 
-If `db` or `app` show `starting` after a couple of minutes, something is wrong.
+If `db` or `app` show `starting` after a couple of minutes, something is wrong. Listed below are some helpful debugging commands. If you're unsure of how to decipher the outputs, paste them into a LLM and have it assist you in troubleshooting!
 
 ### Useful Debugging Commands
 
