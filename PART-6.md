@@ -11,7 +11,7 @@ The script will run through each condition and print `PASS` or `FAIL` with a hin
 
 **Once you have ensured all checks have passed, please take a screenshot of the check script's output and paste it into your group's document. In addition, update the `README.md` in the `inet4031-testlab12` directory with your own content in each section. We expect a complete README.**
 
-**Once your repository has been completed and updated, upload your repository's link into your group's document.**
+**Once your repository has been completed and updated, upload your repository onto GitHub, and link it into your group's document.**
 
 ## If You Get Stuck
 
