@@ -21,7 +21,7 @@ programming external connectivity on endpoint inet4031-testlab12-web-1
 host port 0.0.0.0:80/tcp: address already in use     
 ```
 
-We can see that Docker is trying to tell us that port 80 is in use. Since we used port 80 to host our CRUD application from previous labs, Docker can't share the same port as our previous CRUD application. To fix this, we can disable Apache2 on the host VM to free up port 80.
+We can see that Docker is trying to tell us that port 80 (HTTP) is in use. Since we used port 80 to host our CRUD application from previous labs, Docker can't share the same port as our previous CRUD application. To fix this, we can disable Apache2 on the host VM to free up port 80.
 
 ```bash
 sudo systemctl stop apache2
