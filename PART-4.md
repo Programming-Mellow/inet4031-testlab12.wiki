@@ -33,7 +33,7 @@ Now, try running this command again and your containers should build properly th
 docker compose up --build
 ```
 
-If everything starts correctly, open a second terminal, navigate into your directory using `cd` and check container status:
+If everything starts correctly, open a second terminal window, navigate into your directory using `cd` and check container status:
 
 ```bash
 docker compose ps
