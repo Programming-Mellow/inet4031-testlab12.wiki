@@ -23,7 +23,7 @@ curl http://localhost:80/health
 ```
 Expected: `{"database": "connected","status": "healthy"}`
 
-**Take a screenshot of your CLI showing `curl http://localhost:80/health` is returning the expected outcome above.**
+**Take a screenshot of your CLI showing `curl http://localhost:80/health` is returning the expected outcome above. Put it into your group's document.**
 
 **4.** The API returns the seed ticket from the database:
 ```bash
