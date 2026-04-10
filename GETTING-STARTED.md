@@ -90,6 +90,18 @@ _Note: if you skip this step, Docker commands will silently fail with a permissi
 
 The first command adds you to the group permanently. The second applies it to your current terminal session immediately without requiring a full logout. If you open a new terminal later, the group will already be active.
 
+To ensure this change remains permanent, exit your VM instance by typing in the command into your CLI:
+```bash
+exit
+```
+
+Close out of the VSCode window then open it back up. Sign back into your VM in VSCode. After you log back in, run the following command in your CLI:
+```bash
+groups
+```
+
+You should see "docker" in the output. 
+
 **Attach a screenshot into your document of your successful run of the command listed below:**
 ```bash
 sudo docker run hello-world
