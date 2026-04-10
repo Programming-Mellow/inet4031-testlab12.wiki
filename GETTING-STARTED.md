@@ -59,7 +59,7 @@ Click "Connect to Host..." and input your VM's IP address as you normally would 
 
 ***
 
-After connecting successfully, you should see in the bottom left corner your VM's IP address. From here, I would recommend opening your home directory folder so it is displayed in your VSCode window and opening a new terminal instance by using the tabs on the top left corner of your VSCode Window.
+After connecting successfully, you should see in the bottom left corner your VM's IP address. From here, I would recommend opening your home directory folder by using the **"Open Folder"** button so it is displayed in your VSCode window and opening a new terminal instance by using the tabs on the top left corner of your VSCode Window.
 
 <img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/9787e27c-0eb6-44e7-97e9-fa0cbb6d558c" />
 
